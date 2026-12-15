@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VÉRTICE Creative Studio. Diseño publicitario, historias, catálogos e identidad visual para restaurantes, barberías y tiendas.">
+<title>VÉRTICE — Creative Studio</title>
+<style>
+:root{--black:#090909;--panel:#121316;--white:#f7f7f7;--silver:#aeb2ba;--muted:#a4a6ac;--line:#292b30}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-weight:900;letter-spacing:.18em;font-size:1.35rem}.brand small{display:block;font-size:.55rem;letter-spacing:.32em;color:var(--silver);font-weight:600}
+.links{display:flex;gap:26px;color:#d0d1d4;font-size:.9rem}.links a:hover{color:var(--silver)}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px;border-radius:8px}
+.hero{padding:110px 0 95px;background:radial-gradient(ellipse at 78% 35%,#25272d 0,transparent 38%),linear-gradient(135deg,#090909,#101115)}
+.eyebrow{color:var(--silver);letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:700}
+h1{font-size:clamp(3rem,8vw,6.7rem);line-height:.98;letter-spacing:-.065em;margin:22px 0;max-width:850px}
+h1 span{color:var(--silver)}.lead{font-size:1.12rem;color:#c2c4c9;max-width:620px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 21px;border-radius:4px;font-weight:700;font-size:.9rem;border:1px solid var(--silver)}
+.primary{background:var(--white);color:#090909}.secondary{color:var(--white)}
+section{padding:82px 0}.section-head{max-width:650px;margin-bottom:34px}
+h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;letter-spacing:-.04em;margin:10px 0 14px}
+.sub{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:8px;min-height:205px}
+.num{color:var(--silver);font-size:.78rem;letter-spacing:.12em}.card h3{margin:17px 0 8px;font-size:1.2rem}.card p{color:var(--muted);margin:0;font-size:.94rem}
+.portfolio{background:#101114}.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sample-card{background:#090909;border:1px solid #36383e;border-radius:8px;overflow:hidden;min-width:0}.sample-card img{display:block;width:100%;aspect-ratio:1.43/1;object-fit:cover}.sample-caption{padding:17px 18px}.sample-caption .tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--silver)}.sample-caption h3{margin:7px 0 4px;font-size:1.12rem}.sample-caption p{margin:0;color:var(--muted);font-size:.88rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{border-top:1px solid var(--silver);padding-top:17px}.step b{font-size:1.7rem;color:var(--silver)}.step h3{margin:7px 0}
+.cta{background:linear-gradient(120deg,#d6d8dc,#8e929b);color:#101114;padding:55px;border-radius:10px}.cta p{max-width:600px;color:#303238}.cta .btn{border-color:#101114;background:#101114;color:white}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:10;background:#f7f7f7;color:#090909;border:1px solid #aeb2ba;border-radius:999px;padding:13px 19px;font-weight:800;box-shadow:0 8px 28px rgba(0,0,0,.35)}.whatsapp-float:hover{transform:translateY(-2px)}
+.note{font-size:.78rem;color:#858891;margin-top:18px}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#101114;padding:20px 5%;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.grid,.samples,.steps{grid-template-columns:1fr}.hero{padding:78px 0 70px}section{padding:62px 0}.cta{padding:30px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#inicio">VÉRTICE<small>CREATIVE STUDIO</small></a>
+<button class="menu" onclick="document.querySelector('.links').classList.toggle('open')">MENÚ</button>
+<div class="links"><a href="#servicios">Servicios</a><a href="#portafolio">Portafolio</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<div class="eyebrow">Diseño · Publicidad · Identidad</div>
+<h1>Diseñamos lo que<br><span>te hace destacar.</span></h1>
+<p class="lead">Creamos piezas publicitarias que hacen que tu negocio se vea profesional: publicaciones, historias, catálogos y promociones para redes sociales.</p>
+<div class="actions"><a class="btn primary" href="https://wa.me/573238125337?text=Hola%20V%C3%89RTICE%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener">Hablar por WhatsApp</a><a class="btn secondary" href="#servicios">Conocer servicios</a></div>
+</div></section>
+<section id="servicios"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Lo que hacemos</div><h2>Diseño pensado para tu negocio.</h2><p class="sub">Contenido visual para comunicar mejor tus productos, servicios y promociones.</p></div>
+<div class="grid">
+<article class="card"><div class="num">01 / REDES SOCIALES</div><h3>Publicaciones e historias</h3><p>Diseños para Instagram y Facebook que presentan tus productos, novedades y promociones con una imagen coherente.</p></article>
+<article class="card"><div class="num">02 / MATERIAL COMERCIAL</div><h3>Catálogos y menús</h3><p>Catálogos digitales, listas de precios y menús claros, organizados y fáciles de compartir.</p></article>
+<article class="card"><div class="num">03 / CAMPAÑAS</div><h3>Flyers y promociones</h3><p>Piezas para ofertas, eventos, lanzamientos, temporadas especiales y anuncios de tu negocio.</p></article>
+<article class="card"><div class="num">04 / IDENTIDAD</div><h3>Imagen de marca</h3><p>Paleta de color, tipografías y recursos gráficos para que tu negocio mantenga una apariencia reconocible.</p></article>
+<article class="card"><div class="num">05 / VIDEO</div><h3>Contenido promocional</h3><p>Edición de videos cortos para mostrar productos, servicios y novedades en redes sociales.</p></article>
+<article class="card"><div class="num">06 / PERSONALIZADO</div><h3>Diseños a tu medida</h3><p>Adaptamos cada pieza al estilo, público y objetivos de tu negocio.</p></article>
+</div></div></section>
+<section class="portfolio" id="portafolio"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Ideas en acción</div><h2>Un vistazo a lo que podemos crear.</h2><p class="sub">Estos son conceptos demostrativos para mostrar el estilo de VÉRTICE. Se reemplazarán por trabajos reales y autorizados a medida que construyamos el portafolio.</p></div>
+<div class="samples">
+<article class="sample-card"><img src="vertice_portfolio_assets/restaurante.jpg" alt="Diseño promocional conceptual para restaurante"><div class="sample-caption"><div class="tag">Restaurante / Concepto</div><h3>Promociones que abren el apetito.</h3><p>Publicidad para menús, platos y ofertas.</p></div></article>
+<article class="sample-card"><img src="vertice_portfolio_assets/barberia.jpg" alt="Diseño promocional conceptual para barbería"><div class="sample-caption"><div class="tag">Barbería / Concepto</div><h3>Estilo en cada detalle.</h3><p>Contenido para servicios, reservas y promociones.</p></div></article>
+<article class="sample-card"><img src="vertice_portfolio_assets/tienda.jpg" alt="Diseño promocional conceptual para tienda"><div class="sample-caption"><div class="tag">Tienda / Concepto</div><h3>Presenta tu próxima colección.</h3><p>Creatividades para productos, catálogos y lanzamientos.</p></div></article>
+</div></div></section>
+<section id="proceso"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Nuestro proceso</div><h2>Claro, sencillo y creativo.</h2></div>
+<div class="steps">
+<div class="step"><b>01</b><h3>Nos cuentas</h3><p class="sub">Conocemos tu negocio, tus productos y qué necesitas comunicar.</p></div>
+<div class="step"><b>02</b><h3>Diseñamos</h3><p class="sub">Preparamos una propuesta visual alineada con tu marca.</p></div>
+<div class="step"><b>03</b><h3>Entregamos</h3><p class="sub">Revisas el resultado y recibes los archivos acordados, listos para publicar.</p></div>
+</div></div></section>
+<section id="contacto"><div class="wrap"><div class="cta">
+<div class="eyebrow">Hablemos de tu marca</div><h2>Tu próximo diseño empieza aquí.</h2><p>Cuéntanos qué tipo de negocio tienes y qué pieza publicitaria necesitas. Te responderemos con una propuesta.</p>
+<a class="btn" href="https://wa.me/573238125337?text=Hola%20V%C3%89RTICE%2C%20quiero%20cotizar%20un%20dise%C3%B1o%20para%20mi%20negocio." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+<p class="note">Al pulsar el botón se abrirá WhatsApp con un mensaje listo para enviar.</p>
+</div></div></section>
+</main>
+<a class="whatsapp-float" href="https://wa.me/573238125337?text=Hola%20V%C3%89RTICE%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" rel="noopener" aria-label="Contactar a VÉRTICE por WhatsApp">WhatsApp</a>
+<footer><div class="wrap foot"><div><strong>VÉRTICE — CREATIVE STUDIO</strong><br>Diseñamos lo que te hace destacar.</div><div>© 2026 VÉRTICE. Portafolio y conceptos demostrativos.</div></div></footer>
+</body></html>
